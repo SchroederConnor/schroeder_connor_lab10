@@ -23,6 +23,11 @@ class MenuItem{
 
         virtual void display() = 0;
 
+        //this method i found necessary to make, detailed why in webcampus comment.
+        //it boils down to that you need it to make the +operator overload in restaurant work, as you cant change the header of it because
+        //of the python tests.
+        virtual MenuItem* clone() const = 0;
+
 };
 
 #endif

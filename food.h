@@ -16,5 +16,8 @@ class Food : public MenuItem
         void setSpiceLevel(string);
 
         void display() override;
-};
+
+        //clone method necessary for operator+ overload in restaurant
+        MenuItem* clone() const override;
+};  
 #endif

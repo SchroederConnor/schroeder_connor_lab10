@@ -29,6 +29,7 @@ int main(){
     string name, temp, special;
     double price;
     int choice, num;
+    num = 0;
     if(fin_food.is_open()) 
     {
         while(fin_food)
@@ -110,6 +111,7 @@ int main(){
     //Create a Drink type of object named "matcha" using the parameterized constructor
     //Pass "Matcha" as name, 5.5 as price and "Small" as Size
     Drink matcha("Matcha", 5.5, "Small");
+    restaurant + matcha;
 
     //use the insertion operator overload for restaurant to display its information
     cout << restaurant;

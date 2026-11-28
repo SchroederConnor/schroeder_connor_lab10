@@ -25,3 +25,8 @@ void Food::display()
     cout << name << ": $" << price << endl;
     cout << "Spice Level: " << spiceLevel << endl;
 }
+
+//clone method necessary for operator+ overload in restaurant
+MenuItem* Food::clone() const {
+    return new Food(*this);
+}

@@ -14,5 +14,8 @@ class Drink : public MenuItem {
         void setSize(string);
 
         void display() override;
+
+        //clone method necessary for operator+ overload in restaurant
+        MenuItem* clone() const override;
 };
 #endif

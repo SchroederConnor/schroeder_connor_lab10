@@ -25,7 +25,7 @@ class Restaurant{
         //adder
         void addItem(MenuItem*);
         
-        void operator + (MenuItem*);
+        void operator + (MenuItem&);
         //assignment(=) operator overload
         Restaurant& operator = (const Restaurant&);
         //insertion (<<) operator overload

@@ -21,6 +21,6 @@ void Drink::setSize(string s) {size = s;}
 
 void Drink::display()
 {
-    MenuItem::display();
+    cout << name << ": $" << price << endl;
     cout << "Drink Size: " << size << endl;
 }

@@ -22,6 +22,6 @@ void Food::setSpiceLevel(string sl) {spiceLevel = sl;}
 
 void Food::display()
 {
-    MenuItem::display();
+    cout << name << ": $" << price << endl;
     cout << "Spice Level: " << spiceLevel << endl;
 }

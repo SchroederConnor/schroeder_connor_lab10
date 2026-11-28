@@ -32,7 +32,7 @@ double MenuItem::getPrice(){
     return price;
 }
     
-ostream& operator<<(ostream& out,  const MenuItem& rhs) {
-    cout << rhs.name << ": $" << rhs.price << endl;
+ostream& operator<<(ostream& out, MenuItem* rhs) {
+    cout << rhs->getName() << ": $" << rhs->getPrice() << endl;
     return out;
 }

@@ -1,0 +1,27 @@
+#include "food.h"
+
+Food::Food() : MenuItem()
+{
+    spiceLevel = "N/A";
+}
+Food::Food(string n, double p, string sl) : MenuItem(n, p)
+{
+    spiceLevel = sl;
+}
+Food::Food(const Food& fo) : MenuItem(fo) 
+{
+    spiceLevel = fo.spiceLevel;
+}
+Food::~Food()
+{
+    //left empty
+}
+
+string Food::getSpiceLevel() {return spiceLevel;}
+void Food::setSpiceLevel(string sl) {spiceLevel = sl;}
+
+void Food::display()
+{
+    MenuItem::display();
+    cout << "Spice Level: " << spiceLevel << endl;
+}

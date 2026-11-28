@@ -1,14 +1,38 @@
+
 #include "menuItem.h"
 
+MenuItem ::MenuItem(){
+    name = "N/A";
+    price = 0.0;
+}
+MenuItem ::MenuItem  (string n,double p){
+    name = n;
+    price = p;
+}
+MenuItem::MenuItem  (const MenuItem& rhs){
+    name = rhs.name;
+    price = rhs.price;
+}   
+MenuItem::~MenuItem() 
+{
+    //left blank
+}
 
-//write all the constructors 
-//you can use the same code from previous lab
+void MenuItem::setName(string n){
+    name = n;
+}
+void MenuItem::setPrice(double p){
+    price = p;
+}
 
-
-
-
-//write all the gettes/setters
-//you can use the same code from previous lab
+string MenuItem::getName(){
+    return name;
+}
+double MenuItem::getPrice(){
+    return price;
+}
     
-
-MenuItem::~MenuItem(){}
+ostream& operator<<(ostream& out,  const MenuItem& rhs) {
+    cout << rhs.name << ": $" << rhs.price << endl;
+    return out;
+}

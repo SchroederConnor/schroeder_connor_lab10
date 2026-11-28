@@ -12,7 +12,8 @@ class MenuItem{
     public: 
         MenuItem();
         MenuItem(string,double);
-        virtual MenuItem(const MenuItem&);
+        MenuItem(const MenuItem&);
+        virtual ~MenuItem();
 
         void setName(string);
         void setPrice(double);
@@ -20,7 +21,7 @@ class MenuItem{
         string getName();
         double getPrice();
 
-       
+        virtual void display() = 0;
 
 };
 
